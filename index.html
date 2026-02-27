@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathavan R | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== GLOBAL ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0d1b2a;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:linear-gradient(90deg,#c1121f,#003566);
+    padding:60px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-family:'Oswald',sans-serif;
+    font-size:48px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+header h2{
+    font-weight:300;
+    margin-top:10px;
+    color:#ffd60a;
+}
+
+/* ===== SECTION STYLE ===== */
+section{
+    padding:50px 10%;
+}
+
+.section-title{
+    font-family:'Oswald',sans-serif;
+    font-size:30px;
+    color:#ffd60a;
+    margin-bottom:20px;
+    border-left:5px solid #c1121f;
+    padding-left:15px;
+}
+
+/* ===== PROFILE ===== */
+.profile{
+    background:#1b263b;
+    border-radius:10px;
+    padding:25px;
+}
+
+/* ===== EXPERIENCE ===== */
+.card{
+    background:#003566;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 20px #c1121f;
+}
+
+.card h3{
+    color:#ffd60a;
+}
+
+/* ===== SKILLS ===== */
+.skills ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    list-style:none;
+    gap:15px;
+}
+
+.skills li{
+    background:#c1121f;
+    padding:10px;
+    border-radius:8px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#000814;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.contact span{
+    display:block;
+    margin:5px 0;
+}
+.email-btn{
+    display:inline-block;
+    background:#ffd60a;
+    color:#000814;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.email-btn:hover{
+    background:#c1121f;
+    color:#fff;
+    box-shadow:0 0 15px #ffd60a;
+    transform:scale(1.05);
+}.superman-btn{
+    position:relative;
+    display:inline-block;
+    padding:15px 35px;
+    font-size:18px;
+    font-weight:700;
+    color:#ffd60a;
+    text-decoration:none;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    background:#c1121f;
+    border-radius:50px;
+    overflow:hidden;
+    transition:0.3s ease-in-out;
+    box-shadow:0 0 10px #c1121f,
+               0 0 20px #c1121f,
+               0 0 40px #c1121f;
+}
+
+/* Hover Power Effect */
+.superman-btn:hover{
+    background:#003566;
+    color:#fff;
+    box-shadow:0 0 15px #ffd60a,
+               0 0 30px #ffd60a,
+               0 0 60px #ffd60a;
+    transform:scale(1.1);
+}
+
+/* Glowing Animation */
+@keyframes glowPulse{
+    0%{
+        box-shadow:0 0 10px #c1121f,
+                   0 0 20px #c1121f,
+                   0 0 40px #c1121f;
+    }
+    50%{
+        box-shadow:0 0 20px #ffd60a,
+                   0 0 40px #ffd60a,
+                   0 0 80px #ffd60a;
+    }
+    100%{
+        box-shadow:0 0 10px #c1121f,
+                   0 0 20px #c1121f,
+                   0 0 40px #c1121f;
+    }
+}
+
+.superman-btn{
+    animation:glowPulse 2s infinite alternate;
+}
+
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mathavan R</h1>
+    <h2>Content Writer</h2>
+</header>
+
+<section>
+    <h2 class="section-title">Profile</h2>
+    <div class="profile">
+        <p>
+        Enthusiastic and creative aspiring content writer with strong command of English and passion for storytelling,
+        blogging, and digital content creation. Skilled in SEO writing across lifestyle, technology, health,
+        and business niches. Adept at research, tone adaptation, and meeting tight deadlines.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Work Experience</h2>
+
+    <div class="card">
+        <h3>Data Entry (2024)</h3>
+        <p>
+        Accurate and organized data entry professional with focus on speed, confidentiality,
+        and quality. Strong time management and attention to detail.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Pharmacist (2023 - 2024)</h3>
+        <p>
+        Managed workload efficiently during peak hours. High accuracy in labeling,
+        documentation, dosage calculation, and compliance with pharmacy laws.
+        </p>
+    </div>
+
+</section>
+
+<section>
+    <h2 class="section-title">Education</h2>
+    <div class="profile">
+        <p><strong>2017-2019:</strong> SRM Muthamizh – Higher Secondary Education</p>
+        <p><strong>2019-2021:</strong> M.G. R University – Diploma in Pharmacy (GPA: 3.8/4.0)</p>
+    </div>
+</section>
+
+<section class="skills">
+    <h2 class="section-title">Skills</h2>
+    <ul>
+        <li>Project Management</li>
+        <li>Public Relations</li>
+        <li>Teamwork</li>
+        <li>Time Management</li>
+        <li>Leadership</li>
+        <li>Effective Communication</li>
+        <li>Critical Thinking</li>
+    </ul>
+</section>
+
+<section>
+    <h2 class="section-title">Languages</h2>
+    <div class="profile">
+        <p>English (Fluent)</p>
+        <p>Tamil (Fluent)</p>
+        <p>Italian (Basic)</p>
+    </div>
+</section>
+
+<footer>
+    <div class="contact">
+        <span>📞 8940052368</span>
+        <span>📧 ravimathavan07@gmail.com</span>
+        <span>📍 Chidambaram</span>
+
+        <br><br>
+
+<a href="mailto:ravimathavan07@gmail.com?subject=Portfolio Inquiry&body=Hello Mathavan,"
+   class="superman-btn">
+   ✉ Send Email
+</a>
+    </div>
+</footer>
+
+</body>
+</html>
